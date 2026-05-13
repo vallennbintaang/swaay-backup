@@ -1,0 +1,117 @@
+* {
+  background-color: rgba(44, 0, 30, 0.98);
+  color: #ffffff;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 13px;
+}
+
+/* bar spacing */
+.modules-left {
+  margin-left: 10px;
+}
+
+.modules-right {
+  margin-right: 10px;
+}
+
+/* workspace */
+#workspaces button {
+  all: initial;
+  padding: 0 8px;
+  margin: 0 2px;
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.25);
+
+  border-bottom: 2px solid transparent;
+  transition: all 200ms;
+}
+
+/* workspace aktif */
+#workspaces button.focused {
+  color: #ffffff;
+  border-bottom: 2px solid #E95420;
+}
+
+/* workspace ada aplikasi */
+#workspaces button.occupied {
+  color: rgba(255, 255, 255, 0.8);
+  border-bottom: 2px solid #FFD65A;
+}
+
+/* workspace urgent */
+#workspaces button.urgent {
+  color: #ff4444;
+  border-bottom: 2px solid #ff4444;
+}
+
+/* hover */
+#workspaces button:hover {
+  color: #FF6A3D;
+  border-bottom: 2px solid #FF6A3D;
+}
+
+/* module spacing */
+#clock,
+#network,
+#pulseaudio,
+#battery,
+#tray,
+#custom-media {
+  margin: 0 4px;
+}
+
+/* tooltip */
+tooltip {
+  background-color: rgba(61, 26, 42, 0.95);
+  color: #ffffff;
+  padding: 6px 8px;
+}
+
+/* media */
+#custom-media {
+  color: #FF6A3D;
+}
+
+/* arch / power */
+#custom-arch {
+  color: #E95420;
+  font-size: 15px;
+}
+
+/* window title */
+#window {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* clock */
+#clock {
+  color: #E95420;
+  font-weight: bold;
+}
+
+/* network */
+#network {
+  color: #ffffff;
+}
+
+/* battery */
+#battery.warning {
+  color: #FF6A3D;
+}
+
+#battery.critical {
+  color: #cc241d;
+}
+
+#battery.charging {
+  color: #E95420;
+}
+
+/* hover effect global */
+button:hover {
+  color: #FF6A3D;
+}

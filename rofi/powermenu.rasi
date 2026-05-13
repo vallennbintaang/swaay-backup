@@ -1,0 +1,81 @@
+configuration {
+    modi: "drun";
+    show-icons: false;
+    disable-history: true;
+    hide-scrollbar: true;
+    sidebar-mode: false;
+    font: "CaskaydiaCove Nerd Font Mono 11";
+}
+
+* {
+    background: transparent;
+    background-alt: transparent;
+    foreground: #ffffffee;
+    selected: #ffffff15;
+    active: #ffffff10;
+    urgent: #ff5555aa;
+    border-colour: transparent;
+    separatorcolor: transparent;
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+window {
+    location: northwest;
+    anchor: northwest;
+    x-offset: 10px;
+    y-offset: 10px;
+    width: 280px;
+    border: 0px;
+    border-color: #E95420;
+    border-radius: 8px;
+    background-color: #111111;
+}
+
+mainbox {
+    padding: 14px;
+    spacing: 0px;
+    background-color: transparent;
+    children: [ "listview" ];
+}
+
+listview {
+    columns: 1;
+    lines: 5;
+    spacing: 6px;
+    cycle: true;
+    dynamic: true;
+    scrollbar: false;
+    layout: vertical;
+    fixed-height: true;
+    fixed-columns: true;
+    background-color: transparent;
+}
+
+element {
+    padding: 12px;
+    spacing: 0px;
+    border-radius: 4px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: #ffffffd0;
+}
+
+element selected.normal {
+    background-color: #E95420;
+    text-color: #ffffffff;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    highlight: none;
+    vertical-align: 0.5;
+    horizontal-align: 0.5;
+    cursor: inherit;
+    font: "CaskaydiaCove Nerd Font Mono 11";
+}

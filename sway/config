@@ -1,0 +1,17 @@
+# Variables
+set $mod Mod4
+set $left h
+set $down j
+set $up k
+set $right l
+set $term kitty
+
+# Wallpaper
+output * bg ~/Pictures/wallpaper/wallhaven-qrgqyq.jpg fill
+
+# Include Fedora defaults
+include /etc/sway/config.d/*.conf
+include /usr/share/sway/config.d/*.conf
+
+# Include modular configs
+include ~/.config/sway/config.d/*.conf
